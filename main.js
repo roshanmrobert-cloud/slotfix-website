@@ -226,8 +226,7 @@ ScrollTrigger.create({ trigger: '.box', start: 'top 60%', once: true, onEnter: (
 /* ---------- Lead form ----------
    FORM_ENDPOINT ''          → free hosting: opens WhatsApp (if number set) or the email app, pre-filled
    FORM_ENDPOINT 'contact.php' → Web Hosting: sends the request by email from the server */
-const W3F_KEY = '';                // Web3Forms access key (free, sent to info@slotfix.ch) – empty = email-app fallback
-const FORM_ENDPOINT = W3F_KEY ? 'https://api.web3forms.com/submit' : '';
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/e4d6ce78233c5ab71973516e41dcfac8'; // FormSubmit → info@slotfix.ch (free, activated 4 Dec 2026)
 const WHATSAPP = '';               // e.g. '41791234567' (no +, no spaces)
 const EMAIL = 'info@slotfix.ch';
 const leadT = Math.floor(Date.now() / 1000);
@@ -238,8 +237,8 @@ $('#lead').addEventListener('submit', async e => {
   let ok = false, text;
   if (FORM_ENDPOINT) {
     const hp = data.get('website') || ''; data.delete('website');
-    data.append('access_key', W3F_KEY); data.append('botcheck', hp); data.append('from_name', 'Slotfix Website');
-    data.append('subject', 'Neue Demo-Anfrage: ' + (data.get('business') || '')); data.append('Sprache', lang);
+    data.append('_honey', hp); data.append('_captcha', 'false'); data.append('_template', 'table');
+    data.append('_subject', 'Neue Demo-Anfrage: ' + (data.get('business') || '')); data.append('Sprache', lang);
     btn.disabled = true;
     try {
       const ac = new AbortController(); setTimeout(() => ac.abort(), 12000);
