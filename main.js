@@ -226,7 +226,7 @@ ScrollTrigger.create({ trigger: '.box', start: 'top 60%', once: true, onEnter: (
 /* ---------- Lead form ----------
    FORM_ENDPOINT ''          → free hosting: opens WhatsApp (if number set) or the email app, pre-filled
    FORM_ENDPOINT 'contact.php' → Web Hosting: sends the request by email from the server */
-const FORM_ENDPOINT = '';
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/info@slotfix.ch'; // free form-to-email (works on GitHub Pages)
 const WHATSAPP = '';               // e.g. '41791234567' (no +, no spaces)
 const EMAIL = 'info@slotfix.ch';
 const leadT = Math.floor(Date.now() / 1000);
@@ -236,11 +236,20 @@ $('#lead').addEventListener('submit', async e => {
   const data = new FormData(form);
   let ok = false, text;
   if (FORM_ENDPOINT) {
-    data.append('t', leadT); data.append('lang', lang);
+    const hp = data.get('website') || ''; data.delete('website');
+    data.append('_honey', hp); data.append('_captcha', 'false'); data.append('_template', 'table');
+    data.append('_subject', 'Neue Demo-Anfrage: ' + (data.get('business') || '')); data.append('Sprache', lang);
     btn.disabled = true;
-    try { const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: data }); ok = r.ok && (await r.json()).ok; } catch (_) {}
+    try {
+      const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      const j = await r.json(); ok = r.ok && (j.ok === true || j.success === true || j.success === 'true');
+    } catch (_) {}
     btn.disabled = false;
-    text = ok ? I18N[lang].lead_ok : I18N[lang].lead_err;
+    if (!ok) { // fallback so no lead is lost: open the email app pre-filled
+      const body = `${I18N[lang].wa_intro}\n\nName: ${data.get('name')}\n${I18N[lang].ph_biz}: ${data.get('business')}\n${I18N[lang].ph_phone}: ${data.get('phone')}`;
+      window.open(`mailto:${EMAIL}?subject=${encodeURIComponent('Demo – ' + data.get('business'))}&body=${encodeURIComponent(body)}`, '_self');
+    }
+    text = ok ? I18N[lang].lead_ok : I18N[lang].mail_open;
   } else {
     const body = `${I18N[lang].wa_intro}\n\nName: ${data.get('name')}\n${I18N[lang].ph_biz}: ${data.get('business')}\n${I18N[lang].ph_phone}: ${data.get('phone')}`;
     const url = WHATSAPP
