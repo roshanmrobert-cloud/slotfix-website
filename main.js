@@ -9,7 +9,7 @@ const touch = matchMedia('(hover: none)').matches;
 /* ---------- Sound engine (Web Audio, unlocked on first tap/click) ---------- */
 const SFX = (() => {
   const names = ['hover', 'press', 'toggle', 'success', 'step', 'whoosh', 'chirp', 'pop'];
-  const vol = { hover: .18, press: .35, toggle: .3, success: .35, step: .16, whoosh: .28, chirp: .25, pop: .3 };
+  const vol = { hover: .07, press: .22, toggle: .2, success: .26, step: .09, whoosh: .16, chirp: .18, pop: .2 };
   let ctx, buffers = {}, unlocked = false, last = {};
   let on = localStorage.getItem('slotfix-sound') !== 'off';
   async function unlock() {

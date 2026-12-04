@@ -232,3 +232,6 @@ details p{color:var(--dim);font-size:1.1rem;line-height:1.6}
 .wa-btn:hover{background:rgba(37,211,102,.1);transform:translateY(-2px)}
 .wa-float{position:fixed;right:1.2rem;bottom:1.2rem;z-index:80;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .25s}
 .wa-float:hover{transform:scale(1.08)}
+
+/* apple cursor */
+@media (hover:hover){html,body,a,button,summary,label,input,select,.tilt,.plan,[data-sfx]{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cdefs%3E%3Cfilter id='s' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeDropShadow dx='0' dy='1' stdDeviation='.9' flood-opacity='.45'/%3E%3C/filter%3E%3C/defs%3E%3Cpath filter='url(%23s)' d='M6 3.5v18.2l4.6-4.4 2.9 6.6 3-1.3-2.9-6.5h6.4z' fill='%23111' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") 6 3,auto!important}input,textarea{cursor:text!important}.cursor{display:none!important}}
