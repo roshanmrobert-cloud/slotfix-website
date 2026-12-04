@@ -240,11 +240,14 @@ $('#lead').addEventListener('submit', async e => {
     data.append('_honey', hp); data.append('_captcha', 'false'); data.append('_template', 'table');
     data.append('_subject', 'Neue Demo-Anfrage: ' + (data.get('business') || '')); data.append('Sprache', lang);
     btn.disabled = true;
-    try {
-      const ac = new AbortController(); setTimeout(() => ac.abort(), 12000);
-      const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' }, signal: ac.signal });
-      const j = await r.json(); ok = r.ok && (j.ok === true || j.success === true || j.success === 'true');
-    } catch (_) {}
+    // FormSubmit delivers reliably but often answers slowly: send in the background (keepalive),
+    // and only fall back to the email app if the request fails fast (e.g. offline / blocked).
+    const failed = await Promise.race([
+      fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' }, keepalive: true })
+        .then(r => !r.ok && r.status !== 0).catch(() => true),
+      new Promise(r => setTimeout(() => r(false), 2500))
+    ]);
+    ok = !failed;
     btn.disabled = false;
     if (!ok) { // fallback so no lead is lost: open the email app pre-filled
       const body = `${I18N[lang].wa_intro}\n\nName: ${data.get('name')}\n${I18N[lang].ph_biz}: ${data.get('business')}\n${I18N[lang].ph_phone}: ${data.get('phone')}`;
