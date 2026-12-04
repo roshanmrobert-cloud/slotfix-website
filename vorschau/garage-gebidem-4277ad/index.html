@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cut">
+<title>Garage Gebidem – Autowerkstatt in Visperterminen</title>
+<meta name="description" content="Garage Gebidem, Visperterminen: Wartung, Reparatur, Reifen, Batterie, Klimaservice, Gebrauchtwagen und E-Bike-Service. Termin online buchen.">
+<meta name="robots" content="noindex">
+<link rel="preload" as="image" href="img/hero-poster.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"Garage Gebidem","url":"https://garagegebidem.ch/","telephone":"+41792035363","email":"info@garagegebidem.ch","foundingDate":"1995","address":{"@type":"PostalAddress","streetAddress":"Dorfstrasse 122","postalCode":"3932","addressLocality":"Visperterminen","addressRegion":"VS","addressCountry":"CH"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"13:00","closes":"17:00"}]}</script>
+<style>
+:root{--c:#f5a000;--cd:#d98a00;--ink:#14181d;--soft:#5b6470;--bg:#f6f7f9;--line:#e1e5ea;--dark:#0e1115}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:"Avenir Next","Helvetica Neue",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}img,video{display:block;max-width:100%}button,input,select,textarea{font:inherit}
+.wrap{max-width:1140px;margin:auto;padding:0 1.4rem}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.12}
+.draft{background:#000;color:#ddd;text-align:center;font-size:.75rem;padding:.4rem 1rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--c);color:#111;text-decoration:none;border:0;border-radius:99px;padding:.9rem 1.6rem;font-weight:700;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#ffb21f}.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn.dark{background:var(--ink);color:#fff}
+header{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s,box-shadow .3s;color:#fff}
+.has-draft header{top:30px}header.solid{background:rgba(14,17,21,.94);backdrop-filter:blur(8px);top:0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{font-family:Georgia,serif;font-size:1.6rem;text-decoration:none;font-style:italic}
+nav{display:flex;align-items:center;gap:1.6rem}nav a.l{text-decoration:none;font-size:.95rem;opacity:.85}nav a.l:hover{opacity:1}
+.lang{display:flex;border:1px solid rgba(255,255,255,.3);border-radius:99px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;padding:.32rem .55rem;font-size:.75rem;font-weight:600;cursor:pointer;opacity:.7}.lang button.on{background:var(--c);color:#111;opacity:1}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--dark)}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.2))}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:5rem;padding-bottom:4rem}
+.kick{letter-spacing:.28em;text-transform:uppercase;font-size:.74rem;color:var(--c);font-weight:600}
+.hero h1{font-size:clamp(2.7rem,7vw,5.6rem);margin:.7rem 0 1.1rem;max-width:12ch}.hero h1 em{color:var(--c)}
+.hero p.lead{max-width:46ch;font-size:1.1rem;opacity:.9}.ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
+.trust{display:flex;gap:2.2rem;flex-wrap:wrap;margin-top:2.8rem;font-size:.9rem}.trust b{display:block;font-size:1.7rem;font-family:Georgia,serif;font-weight:400;color:var(--c)}
+section{padding:6rem 0}.sh{max-width:640px;margin-bottom:2.8rem}.sh h2{font-size:clamp(2rem,4.4vw,3.2rem);margin-top:.5rem}.sh p{color:var(--soft);margin-top:.8rem}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.6rem;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.08)}.card i{font-style:normal;font-size:1.6rem;width:52px;height:52px;border-radius:14px;background:#fff4dc;display:grid;place-items:center;margin-bottom:1rem}
+.card h3{font-size:1.3rem}.card p{color:var(--soft);font-size:.93rem;margin:.4rem 0 1rem;flex:1}.card a{font-weight:700;color:var(--cd);text-decoration:none;font-size:.92rem}
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:4rem;align-items:center}.about .ph{border-radius:24px;overflow:hidden;aspect-ratio:4/5;position:relative}.about .ph img{width:100%;height:100%;object-fit:cover}
+.about .badge{position:absolute;left:1.2rem;bottom:1.2rem;background:#fff;border-radius:16px;padding:1rem 1.2rem;box-shadow:0 10px 30px rgba(0,0,0,.18)}.about .badge b{font-family:Georgia,serif;font-size:2rem;font-weight:400;color:var(--cd);display:block;line-height:1}
+.about p{color:var(--soft);margin-top:1rem}.ticks{list-style:none;padding:0;margin-top:1.4rem}.ticks li{padding:.35rem 0 .35rem 1.8rem;position:relative}.ticks li:before{content:"✓";position:absolute;left:0;color:var(--cd);font-weight:800}
+.dark{background:var(--dark);color:#fff}.dark .sh p{color:#aab2bd}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}.tile{position:relative;border-radius:24px;overflow:hidden;min-height:360px;display:flex;align-items:flex-end;padding:2rem;color:#fff}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}.tile:hover img{transform:scale(1.05)}.tile:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.1) 70%)}
+.tile div{position:relative;z-index:2}.tile h3{font-size:1.9rem}.tile p{opacity:.85;margin:.4rem 0 1rem;max-width:40ch}
+.band{background:var(--c);color:#111;border-radius:28px;padding:3rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}.band h2{font-size:clamp(1.8rem,3.6vw,2.6rem);max-width:18ch}
+.band p{margin-top:.5rem;max-width:44ch}
+.contact{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.1rem}.contact .card h3{font-size:1.15rem;margin-bottom:.6rem}.contact .card p{margin:0;flex:none}
+.hours{width:100%;border-collapse:collapse;font-size:.93rem}.hours td{padding:.35rem 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right}
+.open{display:inline-block;font-size:.78rem;font-weight:700;padding:.2rem .6rem;border-radius:99px;margin-bottom:.7rem}.open.y{background:#e3f7e8;color:#167a35}.open.n{background:#fde8e8;color:#a32020}
+footer{background:var(--dark);color:#aab2bd;padding:2.5rem 0 6rem;font-size:.88rem}footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}footer a{color:#fff;text-decoration:none;margin-right:1rem}
+.mbar{display:none}
+.bk{position:fixed;inset:0;z-index:60;background:rgba(10,12,15,.6);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:1rem}.bk.on{display:flex}
+.bk form{background:#fff;border-radius:24px;width:100%;max-width:470px;max-height:92vh;overflow:auto;padding:1.8rem;position:relative}
+.bk h3{font-size:1.7rem;margin-bottom:.2rem}.bk .sub{color:var(--soft);font-size:.9rem;margin-bottom:1rem}.x{position:absolute;top:.8rem;right:1rem;background:none;border:0;font-size:1.8rem;cursor:pointer;color:#888}
+.f{display:grid;gap:.75rem}.row{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}label{font-size:.82rem;font-weight:600;display:grid;gap:.3rem}
+input,select,textarea{border:1.5px solid var(--line);border-radius:12px;padding:.75rem .85rem;background:#fff;width:100%}input:focus,select:focus,textarea:focus{outline:none;border-color:var(--c)}
+.err{color:#b42318;font-size:.82rem;min-height:1.1em}.ok{text-align:center;padding:1rem 0}.ok .big{font-size:3rem;color:#167a35}.ok p{color:var(--soft);margin:.6rem 0 1.2rem}
+.hp{position:absolute;left:-9999px}
+@media(max-width:960px){.svc{grid-template-columns:1fr 1fr}.about,.split,.contact{grid-template-columns:1fr}.about{gap:2rem}nav a.l{display:none}}
+@media(max-width:620px){section{padding:4.2rem 0}.svc{grid-template-columns:1fr}.hero:after{background:linear-gradient(0deg,rgba(0,0,0,.9) 20%,rgba(0,0,0,.45))}.hero{align-items:flex-end}
+nav .btn{display:none}.band{padding:2rem}.row{grid-template-columns:1fr}
+.mbar{display:grid;grid-template-columns:1fr 1fr 1.4fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);padding:.55rem .6rem calc(.55rem + env(safe-area-inset-bottom));gap:.5rem}
+.mbar a,.mbar button{border-radius:12px;padding:.7rem .4rem;text-align:center;font-weight:700;font-size:.88rem;text-decoration:none;border:1px solid var(--line);background:#fff;cursor:pointer}.mbar .b{background:var(--c);border-color:var(--c)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body class="has-draft">
+<div class="draft" id="draft" data-t="draft">Entwurf von Slotfix – Fotos sind Platzhalter.</div>
+
+<header id="hd"><div class="wrap">
+  <a class="logo" href="#top">Garage Gebidem</a>
+  <nav>
+    <a class="l" href="#leistungen" data-t="n1">Leistungen</a>
+    <a class="l" href="#fahrzeuge" data-t="n2">Fahrzeuge & E-Bike</a>
+    <a class="l" href="#kontakt" data-t="n3">Kontakt</a>
+    <div class="lang" role="group" aria-label="Sprache"><button data-l="de">DE</button><button data-l="fr">FR</button><button data-l="it">IT</button><button data-l="en">EN</button></div>
+    <button class="btn" onclick="book()" data-t="cta">Termin buchen</button>
+  </nav>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <img class="poster" src="img/hero-poster.jpg" alt="">
+  <video autoplay muted loop playsinline preload="metadata" poster="img/hero-poster.jpg"><source src="img/hero.mp4" type="video/mp4"></video>
+  <div class="wrap">
+    <p class="kick" data-t="kick">Autowerkstatt · Visperterminen · seit 1995</p>
+    <h1 data-t="h1" data-html>Ihr Auto in <em>guten Händen.</em></h1>
+    <p class="lead" data-t="lead">Persönliche Atmosphäre, rascher Service auf hohem Niveau – für viele Automarken und Modelle. Und für Ihr E-Bike.</p>
+    <div class="ctas">
+      <button class="btn" onclick="book()" data-t="cta2">Termin online buchen</button>
+      <a class="btn ghost" href="tel:+41792035363">☎ 079 203 53 63</a>
+      <a class="btn ghost" href="https://wa.me/41792035363" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="trust">
+      <div><b>31</b><span data-t="t1">Jahre Erfahrung</span></div>
+      <div><b>5.0 ★</b><span data-t="t2">auf Google</span></div>
+      <div><b>3</b><span data-t="t3">Fachleute im Team</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="leistungen"><div class="wrap">
+  <div class="sh"><p class="kick" data-t="sk">Leistungen</p><h2 data-t="sh">Alles für Ihr Auto. An einem Ort.</h2><p data-t="sp">Wählen Sie eine Leistung und buchen Sie Ihren Termin in 30 Sekunden – rund um die Uhr.</p></div>
+  <div class="svc">
+    <div class="card"><i>🔧</i><h3 data-t="s1">Wartung & Reparatur</h3><p data-t="s1p">Service nach Herstellervorgabe für viele Marken und Modelle.</p><a href="javascript:book('s1')" data-t="bk">Termin buchen →</a></div>
+    <div class="card"><i>🛞</i><h3 data-t="s2">Reifen & Felgen</h3><p data-t="s2p">Reifenwechsel, Auswuchten und neue Felgen.</p><a href="javascript:book('s2')" data-t="bk">Termin buchen →</a></div>
+    <div class="card"><i>🔋</i><h3 data-t="s3">Batterieservice</h3><p data-t="s3p">Prüfen, laden oder ersetzen – damit Ihr Auto immer startet.</p><a href="javascript:book('s3')" data-t="bk">Termin buchen →</a></div>
+    <div class="card"><i>❄️</i><h3 data-t="s4">Klimaanlagenservice</h3><p data-t="s4p">Kontrolle, Reinigung und Befüllung der Klimaanlage.</p><a href="javascript:book('s4')" data-t="bk">Termin buchen →</a></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap about">
+  <div class="ph"><img src="img/p3807517.jpg" alt="" loading="lazy"><div class="badge"><b>1995</b><span data-t="since">gegründet in Visperterminen</span></div></div>
+  <div>
+    <p class="kick" data-t="ak">Über uns</p>
+    <h2 style="font-size:clamp(2rem,4.4vw,3.2rem);margin-top:.5rem" data-t="ah">Klein, persönlich, zuverlässig.</h2>
+    <p data-t="ap1">Wir sind ein überschaubarer Betrieb mit drei Beschäftigten. Bei uns zählen persönliche Atmosphäre und ein rascher Service auf hohem Niveau.</p>
+    <p data-t="ap2">Seit 1995 ist die modern ausgestattete Garage Gebidem bekannt für umfassenden Fahrzeugservice bei verschiedenen Automarken und Modellen.</p>
+    <ul class="ticks"><li data-t="k1">Moderne Ausrüstung für viele Marken</li><li data-t="k2">Persönliche Beratung – Sie kennen uns beim Namen</li><li data-t="k3">Rascher Service, faire Preise</li></ul>
+  </div>
+</div></section>
+
+<section class="dark" id="fahrzeuge"><div class="wrap">
+  <div class="sh"><p class="kick" data-t="vk">Fahrzeuge & E-Bike</p><h2 data-t="vh">Kaufen, verkaufen, fahren.</h2><p data-t="vp">Gepflegte Gebrauchtwagen, faire Ankaufspreise und Service für Ihr E-Bike.</p></div>
+  <div class="split">
+    <div class="tile"><img src="img/p6870331.jpg" alt="" loading="lazy"><div><h3 data-t="v1">Gebrauchtwagen & Ankauf</h3><p data-t="v1p">Occasionen in Top-Zustand – und wir kaufen Ihr Auto an. Fragen Sie uns.</p><a class="btn" href="https://wa.me/41792035363" target="_blank" rel="noopener" data-t="ask">Anfrage per WhatsApp</a></div></div>
+    <div class="tile"><img src="img/p5260115.jpg" alt="" loading="lazy"><div><h3 data-t="v2">ganzgüet E-Bike</h3><p data-t="v2p">Service, Gabel- & Dämpferservice, Reparaturen, Umbau und Bike-Fitting.</p><button class="btn" onclick="book('s6')" data-t="bk2">E-Bike-Termin buchen</button></div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap"><div class="band">
+  <div><h2 data-t="bh">Frühling? Zeit für den Auto-Check.</h2><p data-t="bp">Reifenwechsel, Flugrostentfernung, Klima- und Niveaukontrolle – alles in einem Termin.</p></div>
+  <button class="btn dark" onclick="book('s5')" data-t="bb">Check jetzt buchen</button>
+</div></div></section>
+
+<section id="kontakt" style="padding-top:0"><div class="wrap">
+  <div class="sh"><p class="kick" data-t="ck">Kontakt</p><h2 data-t="ch">Wir sind für Sie da.</h2></div>
+  <div class="contact">
+    <div class="card"><h3 data-t="c1">Adresse</h3><p>Garage Gebidem<br>Studer & Zimmermann<br>Dorfstrasse 122<br>3932 Visperterminen</p><p style="margin-top:1rem"><a class="btn dark" href="https://maps.google.com/?q=Garage+Gebidem+Dorfstrasse+122+3932+Visperterminen" target="_blank" rel="noopener" data-t="route">Route planen</a></p></div>
+    <div class="card"><h3 data-t="c2">Öffnungszeiten</h3><span class="open" id="openNow"></span>
+      <table class="hours"><tr><td data-t="d1">Montag – Freitag</td><td>08:00–12:00<br>13:00–17:00</td></tr><tr><td data-t="d2">Samstag & Sonntag</td><td data-t="cl">geschlossen</td></tr></table></div>
+    <div class="card"><h3 data-t="c3">Telefon & E-Mail</h3><p><a href="tel:+41792035363">☎ 079 203 53 63</a><br><a href="mailto:info@garagegebidem.ch">info@garagegebidem.ch</a></p><p style="margin-top:1rem;display:flex;gap:.5rem;flex-wrap:wrap"><button class="btn" onclick="book()" data-t="cta">Termin buchen</button><a class="btn dark" href="https://wa.me/41792035363" target="_blank" rel="noopener">WhatsApp</a></p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> Garage Gebidem · Studer & Zimmermann · Visperterminen</span><span><a href="impressum.html" data-t="imp">Impressum</a><a href="datenschutz.html" data-t="dsg">Datenschutz</a><span style="opacity:.6">Website: Slotfix</span></span></div></footer>
+
+<div class="mbar"><a href="tel:+41792035363" data-t="call">☎ Anrufen</a><a href="https://wa.me/41792035363" target="_blank" rel="noopener">WhatsApp</a><button class="b" onclick="book()" data-t="cta">Termin buchen</button></div>
+
+<div class="bk" id="bk" role="dialog" aria-modal="true" aria-labelledby="bkT">
+<form id="bkF" novalidate>
+  <button type="button" class="x" onclick="bkClose()" aria-label="×">×</button>
+  <div id="bkForm">
+    <h3 id="bkT" data-t="ft">Termin anfragen</h3><p class="sub" data-t="fs">Wir bestätigen Ihren Termin so schnell wie möglich per Telefon oder E-Mail.</p>
+    <div class="f">
+      <label><span data-t="fl1">Leistung</span><select name="Leistung" id="fSvc" required></select></label>
+      <div class="row"><label><span data-t="fl2">Wunschdatum</span><input type="date" name="Datum" id="fDate" required></label>
+      <label><span data-t="fl3">Zeit</span><select name="Zeit" id="fTime" required><option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option></select></label></div>
+      <div class="row"><label><span data-t="fl4">Name</span><input name="Name" id="fName" required autocomplete="name"></label>
+      <label><span data-t="fl5">Telefon</span><input type="tel" name="Telefon" id="fTel" required autocomplete="tel"></label></div>
+      <label><span data-t="fl6">E-Mail (optional)</span><input type="email" name="E-Mail" autocomplete="email"></label>
+      <div class="row"><label><span data-t="fl7">Automarke / Modell</span><input name="Fahrzeug" autocomplete="off"></label>
+      <label><span data-t="fl8">Kontrollschild (optional)</span><input name="Kennzeichen" autocomplete="off"></label></div>
+      <label><span data-t="fl9">Bemerkung (optional)</span><textarea name="Bemerkung" rows="2"></textarea></label>
+      <input class="hp" name="_honey" tabindex="-1" autocomplete="off">
+      <p class="err" id="fErr" role="alert"></p>
+      <button class="btn" type="submit" id="fBtn" data-t="fsend">Termin anfragen</button>
+    </div>
+  </div>
+  <div class="ok" id="bkOk" hidden><div class="big">✓</div><h3 data-t="okh">Danke! Ihre Anfrage ist da.</h3><p data-t="okp">Wir melden uns innert eines Arbeitstages zur Bestätigung.</p><a class="btn dark" href="tel:+41792035363" data-t="urg">Dringend? 079 203 53 63</a></div>
+  <div class="ok" id="bkFail" hidden><div class="big" style="color:#b42318">!</div><h3 data-t="fah">Senden hat nicht geklappt.</h3><p data-t="fap">Kein Problem – senden Sie die Anfrage mit einem Tipp per WhatsApp oder rufen Sie uns an.</p>
+    <div style="display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap"><a class="btn" id="waFallback" target="_blank" rel="noopener">WhatsApp</a><a class="btn dark" href="tel:+41792035363" data-t="call">☎ Anrufen</a></div></div>
+</form></div>
+
+<script>
+const FORM_ENDPOINT='https://formsubmit.co/ajax/e4d6ce78233c5ab71973516e41dcfac8';
+const SVC=['s1','s2','s3','s4','s5','s6','s7'];
+const T={
+de:{draft:'Entwurf von Slotfix – Fotos sind Platzhalter.',n1:'Leistungen',n2:'Fahrzeuge & E-Bike',n3:'Kontakt',cta:'Termin buchen',kick:'Autowerkstatt · Visperterminen · seit 1995',h1:'Ihr Auto in <em>guten Händen.</em>',lead:'Persönliche Atmosphäre, rascher Service auf hohem Niveau – für viele Automarken und Modelle. Und für Ihr E-Bike.',cta2:'Termin online buchen',t1:'Jahre Erfahrung',t2:'auf Google',t3:'Fachleute im Team',sk:'Leistungen',sh:'Alles für Ihr Auto. An einem Ort.',sp:'Wählen Sie eine Leistung und buchen Sie Ihren Termin in 30 Sekunden – rund um die Uhr.',s1:'Wartung & Reparatur',s1p:'Service nach Herstellervorgabe für viele Marken und Modelle.',s2:'Reifen & Felgen',s2p:'Reifenwechsel, Auswuchten und neue Felgen.',s3:'Batterieservice',s3p:'Prüfen, laden oder ersetzen – damit Ihr Auto immer startet.',s4:'Klimaanlagenservice',s4p:'Kontrolle, Reinigung und Befüllung der Klimaanlage.',s5:'Frühlings-/Sommer-Check',s6:'E-Bike Service',s7:'Etwas anderes',bk:'Termin buchen →',since:'gegründet in Visperterminen',ak:'Über uns',ah:'Klein, persönlich, zuverlässig.',ap1:'Wir sind ein überschaubarer Betrieb mit drei Beschäftigten. Bei uns zählen persönliche Atmosphäre und ein rascher Service auf hohem Niveau.',ap2:'Seit 1995 ist die modern ausgestattete Garage Gebidem bekannt für umfassenden Fahrzeugservice bei verschiedenen Automarken und Modellen.',k1:'Moderne Ausrüstung für viele Marken',k2:'Persönliche Beratung – Sie kennen uns beim Namen',k3:'Rascher Service, faire Preise',vk:'Fahrzeuge & E-Bike',vh:'Kaufen, verkaufen, fahren.',vp:'Gepflegte Gebrauchtwagen, faire Ankaufspreise und Service für Ihr E-Bike.',v1:'Gebrauchtwagen & Ankauf',v1p:'Occasionen in Top-Zustand – und wir kaufen Ihr Auto an. Fragen Sie uns.',ask:'Anfrage per WhatsApp',v2:'ganzgüet E-Bike',v2p:'Service, Gabel- & Dämpferservice, Reparaturen, Umbau und Bike-Fitting.',bk2:'E-Bike-Termin buchen',bh:'Frühling? Zeit für den Auto-Check.',bp:'Reifenwechsel, Flugrostentfernung, Klima- und Niveaukontrolle – alles in einem Termin.',bb:'Check jetzt buchen',ck:'Kontakt',ch:'Wir sind für Sie da.',c1:'Adresse',route:'Route planen',c2:'Öffnungszeiten',d1:'Montag – Freitag',d2:'Samstag & Sonntag',cl:'geschlossen',c3:'Telefon & E-Mail',imp:'Impressum',dsg:'Datenschutz',call:'☎ Anrufen',ft:'Termin anfragen',fs:'Wir bestätigen Ihren Termin so schnell wie möglich per Telefon oder E-Mail.',fl1:'Leistung',fl2:'Wunschdatum',fl3:'Zeit',fl4:'Name',fl5:'Telefon',fl6:'E-Mail (optional)',fl7:'Automarke / Modell',fl8:'Kontrollschild (optional)',fl9:'Bemerkung (optional)',fsend:'Termin anfragen',okh:'Danke! Ihre Anfrage ist da.',okp:'Wir melden uns innert eines Arbeitstages zur Bestätigung.',urg:'Dringend? 079 203 53 63',fah:'Senden hat nicht geklappt.',fap:'Kein Problem – senden Sie die Anfrage mit einem Tipp per WhatsApp oder rufen Sie uns an.',eReq:'Bitte füllen Sie Leistung, Datum, Name und Telefon aus.',eDay:'Am Samstag und Sonntag ist geschlossen. Bitte wählen Sie Montag bis Freitag.',ePast:'Bitte wählen Sie ein Datum ab heute.',eTel:'Bitte geben Sie eine gültige Telefonnummer ein.',sending:'Wird gesendet …',openY:'Jetzt geöffnet',openN:'Jetzt geschlossen',wa:'Hallo Garage Gebidem, ich möchte einen Termin anfragen:'},
+fr:{draft:'Ébauche par Slotfix – les photos sont provisoires.',n1:'Services',n2:'Véhicules & vélo électrique',n3:'Contact',cta:'Prendre rendez-vous',kick:'Garage · Visperterminen · depuis 1995',h1:'Votre voiture <em>entre de bonnes mains.</em>',lead:'Une ambiance personnelle et un service rapide de haut niveau – pour de nombreuses marques et modèles. Et pour votre vélo électrique.',cta2:'Réserver en ligne',t1:'ans d’expérience',t2:'sur Google',t3:'spécialistes',sk:'Services',sh:'Tout pour votre voiture. Au même endroit.',sp:'Choisissez un service et réservez votre rendez-vous en 30 secondes – 24 h/24.',s1:'Entretien & réparation',s1p:'Service selon les prescriptions du constructeur, pour de nombreuses marques.',s2:'Pneus & jantes',s2p:'Changement de pneus, équilibrage et nouvelles jantes.',s3:'Service batterie',s3p:'Contrôler, charger ou remplacer – pour que votre voiture démarre toujours.',s4:'Service climatisation',s4p:'Contrôle, nettoyage et remplissage de la climatisation.',s5:'Check printemps/été',s6:'Service vélo électrique',s7:'Autre chose',bk:'Prendre rendez-vous →',since:'fondé à Visperterminen',ak:'À propos',ah:'Petit, personnel, fiable.',ap1:'Nous sommes une petite entreprise de trois personnes. Chez nous comptent l’ambiance personnelle et un service rapide de haut niveau.',ap2:'Depuis 1995, le Garage Gebidem, équipé de façon moderne, est connu pour son service complet sur différentes marques et modèles.',k1:'Équipement moderne pour de nombreuses marques',k2:'Conseil personnel – on se connaît par son nom',k3:'Service rapide, prix équitables',vk:'Véhicules & vélo électrique',vh:'Acheter, vendre, rouler.',vp:'Occasions soignées, rachat à prix équitable et service pour votre vélo électrique.',v1:'Occasions & rachat',v1p:'Des occasions en parfait état – et nous rachetons votre voiture. Demandez-nous.',ask:'Demande par WhatsApp',v2:'Vélo électrique ganzgüet',v2p:'Service, fourche & amortisseur, réparations, transformation et bike-fitting.',bk2:'Rendez-vous vélo',bh:'Printemps ? C’est l’heure du check.',bp:'Changement de pneus, rouille, climatisation et niveaux – en un seul rendez-vous.',bb:'Réserver le check',ck:'Contact',ch:'Nous sommes là pour vous.',c1:'Adresse',route:'Itinéraire',c2:'Horaires',d1:'Lundi – vendredi',d2:'Samedi & dimanche',cl:'fermé',c3:'Téléphone & e-mail',imp:'Mentions légales',dsg:'Protection des données',call:'☎ Appeler',ft:'Demander un rendez-vous',fs:'Nous confirmons votre rendez-vous au plus vite par téléphone ou e-mail.',fl1:'Service',fl2:'Date souhaitée',fl3:'Heure',fl4:'Nom',fl5:'Téléphone',fl6:'E-mail (facultatif)',fl7:'Marque / modèle',fl8:'Plaque (facultatif)',fl9:'Remarque (facultatif)',fsend:'Envoyer la demande',okh:'Merci ! Votre demande est arrivée.',okp:'Nous vous contactons dans un délai d’un jour ouvrable pour confirmer.',urg:'Urgent ? 079 203 53 63',fah:'L’envoi n’a pas fonctionné.',fap:'Pas de souci – envoyez la demande par WhatsApp en un clic ou appelez-nous.',eReq:'Veuillez remplir service, date, nom et téléphone.',eDay:'Fermé le samedi et le dimanche. Veuillez choisir du lundi au vendredi.',ePast:'Veuillez choisir une date à partir d’aujourd’hui.',eTel:'Veuillez saisir un numéro de téléphone valide.',sending:'Envoi …',openY:'Ouvert maintenant',openN:'Fermé maintenant',wa:'Bonjour Garage Gebidem, je souhaite un rendez-vous :'},
+it:{draft:'Bozza di Slotfix – le foto sono provvisorie.',n1:'Servizi',n2:'Veicoli & e-bike',n3:'Contatto',cta:'Prenota',kick:'Officina · Visperterminen · dal 1995',h1:'La sua auto <em>in buone mani.</em>',lead:'Atmosfera personale e servizio rapido di alto livello – per molte marche e modelli. E per la sua e-bike.',cta2:'Prenota online',t1:'anni di esperienza',t2:'su Google',t3:'specialisti',sk:'Servizi',sh:'Tutto per la sua auto. In un unico posto.',sp:'Scelga un servizio e prenoti in 30 secondi – 24 ore su 24.',s1:'Manutenzione & riparazione',s1p:'Servizio secondo le prescrizioni del costruttore per molte marche.',s2:'Pneumatici & cerchi',s2p:'Cambio gomme, equilibratura e cerchi nuovi.',s3:'Servizio batteria',s3p:'Controllare, caricare o sostituire – perché l’auto parta sempre.',s4:'Servizio climatizzatore',s4p:'Controllo, pulizia e ricarica del climatizzatore.',s5:'Check primavera/estate',s6:'Servizio e-bike',s7:'Altro',bk:'Prenota →',since:'fondata a Visperterminen',ak:'Chi siamo',ah:'Piccoli, personali, affidabili.',ap1:'Siamo una piccola azienda con tre collaboratori. Per noi contano l’atmosfera personale e un servizio rapido di alto livello.',ap2:'Dal 1995 il Garage Gebidem, dotato di attrezzature moderne, è noto per il servizio completo su diverse marche e modelli.',k1:'Attrezzatura moderna per molte marche',k2:'Consulenza personale – ci conosciamo per nome',k3:'Servizio rapido, prezzi onesti',vk:'Veicoli & e-bike',vh:'Comprare, vendere, guidare.',vp:'Usato curato, acquisto a prezzi onesti e servizio per la sua e-bike.',v1:'Usato & acquisto',v1p:'Auto d’occasione in ottimo stato – e acquistiamo la sua auto. Ci chieda.',ask:'Richiesta via WhatsApp',v2:'E-bike ganzgüet',v2p:'Servizio, forcella & ammortizzatore, riparazioni, modifiche e bike-fitting.',bk2:'Prenota servizio e-bike',bh:'Primavera? È ora del check.',bp:'Cambio gomme, ruggine, clima e livelli – tutto in un solo appuntamento.',bb:'Prenota il check',ck:'Contatto',ch:'Siamo qui per lei.',c1:'Indirizzo',route:'Calcola percorso',c2:'Orari',d1:'Lunedì – venerdì',d2:'Sabato & domenica',cl:'chiuso',c3:'Telefono & e-mail',imp:'Note legali',dsg:'Protezione dei dati',call:'☎ Chiama',ft:'Richiedi appuntamento',fs:'Confermiamo il suo appuntamento al più presto per telefono o e-mail.',fl1:'Servizio',fl2:'Data desiderata',fl3:'Ora',fl4:'Nome',fl5:'Telefono',fl6:'E-mail (facoltativo)',fl7:'Marca / modello',fl8:'Targa (facoltativo)',fl9:'Nota (facoltativo)',fsend:'Invia richiesta',okh:'Grazie! La richiesta è arrivata.',okp:'La contatteremo entro un giorno lavorativo per la conferma.',urg:'Urgente? 079 203 53 63',fah:'L’invio non è riuscito.',fap:'Nessun problema – invii la richiesta via WhatsApp con un tocco o ci chiami.',eReq:'Compili servizio, data, nome e telefono.',eDay:'Sabato e domenica chiuso. Scelga da lunedì a venerdì.',ePast:'Scelga una data a partire da oggi.',eTel:'Inserisca un numero di telefono valido.',sending:'Invio …',openY:'Aperto ora',openN:'Chiuso ora',wa:'Buongiorno Garage Gebidem, vorrei un appuntamento:'},
+en:{draft:'Draft by Slotfix – photos are placeholders.',n1:'Services',n2:'Cars & e-bikes',n3:'Contact',cta:'Book now',kick:'Car workshop · Visperterminen · since 1995',h1:'Your car <em>in good hands.</em>',lead:'A personal atmosphere and fast, high-quality service – for many car brands and models. And for your e-bike.',cta2:'Book online',t1:'years of experience',t2:'on Google',t3:'specialists',sk:'Services',sh:'Everything for your car. In one place.',sp:'Pick a service and book your appointment in 30 seconds – around the clock.',s1:'Maintenance & repair',s1p:'Service to manufacturer specifications for many brands and models.',s2:'Tyres & rims',s2p:'Tyre change, balancing and new rims.',s3:'Battery service',s3p:'Test, charge or replace – so your car always starts.',s4:'Air-con service',s4p:'Check, cleaning and refill of your air conditioning.',s5:'Spring/summer check',s6:'E-bike service',s7:'Something else',bk:'Book now →',since:'founded in Visperterminen',ak:'About us',ah:'Small, personal, reliable.',ap1:'We are a small business with three people. A personal atmosphere and fast, high-quality service matter most to us.',ap2:'Since 1995, the modern Garage Gebidem has been known for complete vehicle service across many brands and models.',k1:'Modern equipment for many brands',k2:'Personal advice – we know you by name',k3:'Fast service, fair prices',vk:'Cars & e-bikes',vh:'Buy, sell, ride.',vp:'Well-kept used cars, fair trade-in prices and service for your e-bike.',v1:'Used cars & trade-in',v1p:'Used cars in top condition – and we buy your car. Just ask.',ask:'Ask on WhatsApp',v2:'ganzgüet e-bike',v2p:'Service, fork & shock service, repairs, conversions and bike fitting.',bk2:'Book e-bike service',bh:'Spring? Time for a car check.',bp:'Tyre change, rust removal, air-con and fluid check – all in one appointment.',bb:'Book the check',ck:'Contact',ch:'We are here for you.',c1:'Address',route:'Get directions',c2:'Opening hours',d1:'Monday – Friday',d2:'Saturday & Sunday',cl:'closed',c3:'Phone & email',imp:'Legal notice',dsg:'Privacy',call:'☎ Call',ft:'Request an appointment',fs:'We confirm your appointment as soon as possible by phone or email.',fl1:'Service',fl2:'Preferred date',fl3:'Time',fl4:'Name',fl5:'Phone',fl6:'Email (optional)',fl7:'Car make / model',fl8:'Number plate (optional)',fl9:'Note (optional)',fsend:'Send request',okh:'Thank you! Your request has arrived.',okp:'We will get back to you within one working day to confirm.',urg:'Urgent? 079 203 53 63',fah:'Sending did not work.',fap:'No problem – send your request with one tap on WhatsApp or call us.',eReq:'Please fill in service, date, name and phone.',eDay:'We are closed on Saturday and Sunday. Please choose Monday to Friday.',ePast:'Please choose a date from today.',eTel:'Please enter a valid phone number.',sending:'Sending …',openY:'Open now',openN:'Closed now',wa:'Hello Garage Gebidem, I would like to request an appointment:'}};
+let L='de';
+const $=id=>document.getElementById(id);
+function setLang(l){if(!T[l])l='de';L=l;document.documentElement.lang=l;
+  document.querySelectorAll('[data-t]').forEach(e=>{const v=T[l][e.dataset.t];if(v==null)return;if(e.hasAttribute('data-html'))e.innerHTML=v;else e.textContent=v});
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  const s=$('fSvc'),cur=s.value;s.innerHTML=SVC.map(k=>`<option value="${k}">${T[l][k]}</option>`).join('');if(cur)s.value=cur;
+  try{localStorage.setItem('gg-lang',l)}catch(e){}openNow()}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+function openNow(){const d=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Zurich'})),w=d.getDay(),m=d.getHours()*60+d.getMinutes();
+  const o=w>=1&&w<=5&&((m>=480&&m<720)||(m>=780&&m<1020));const e=$('openNow');e.className='open '+(o?'y':'n');e.textContent=o?T[L].openY:T[L].openN}
+function book(svc){$('bkForm').hidden=false;$('bkOk').hidden=true;$('bkFail').hidden=true;$('fErr').textContent='';
+  const t=new Date();$('fDate').min=t.toISOString().slice(0,10);if(svc)$('fSvc').value=svc;$('bk').classList.add('on');setTimeout(()=>$('fName').focus(),50)}
+function bkClose(){$('bk').classList.remove('on')}
+$('bk').addEventListener('click',e=>{if(e.target.id==='bk')bkClose()});document.addEventListener('keydown',e=>{if(e.key==='Escape')bkClose()});
+$('bkF').querySelectorAll('input,select,textarea').forEach(i=>i.addEventListener('input',()=>$('fErr').textContent=''));
+$('bkF').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,err=$('fErr');
+  if(!$('fSvc').value||!$('fDate').value||!$('fName').value.trim()||!$('fTel').value.trim()){err.textContent=T[L].eReq;return}
+  if(!/^[+0-9 ()\-\/]{9,}$/.test($('fTel').value.trim())){err.textContent=T[L].eTel;$('fTel').focus();return}
+  const d=new Date($('fDate').value+'T12:00:00'),today=new Date();today.setHours(0,0,0,0);
+  if(d<today){err.textContent=T[L].ePast;return}if(d.getDay()===0||d.getDay()===6){err.textContent=T[L].eDay;return}
+  if(f._honey.value)return;
+  const svcTxt=T.de[$('fSvc').value],data=new FormData(f);data.set('Leistung',svcTxt);data.append('Sprache',L.toUpperCase());
+  data.append('_subject','Neue Terminanfrage: '+svcTxt+' – '+$('fDate').value+' '+$('fTime').value);data.append('_template','table');data.append('_captcha','false');
+  const waTxt=`${T[L].wa}\n${T[L][$('fSvc').value]} · ${$('fDate').value} ${$('fTime').value}\n${$('fName').value} · ${$('fTel').value}`;
+  $('waFallback').href='https://wa.me/41792035363?text='+encodeURIComponent(waTxt);
+  const btn=$('fBtn');btn.disabled=true;btn.textContent=T[L].sending;
+  const failed=await Promise.race([fetch(FORM_ENDPOINT,{method:'POST',body:data,headers:{Accept:'application/json'},keepalive:true}).then(r=>!r.ok&&r.status!==0).catch(()=>true),new Promise(r=>setTimeout(()=>r(false),4000))]);
+  btn.disabled=false;btn.textContent=T[L].fsend;$('bkForm').hidden=true;
+  if(failed){$('bkFail').hidden=false}else{$('bkOk').hidden=false;f.reset()}});
+const hd=$('hd');addEventListener('scroll',()=>hd.classList.toggle('solid',scrollY>40),{passive:true});
+$('yr').textContent=new Date().getFullYear();
+let start='de';try{const q=new URLSearchParams(location.search).get('lang');start=q||localStorage.getItem('gg-lang')||(navigator.language||'de').slice(0,2)}catch(e){}
+setLang(start);
+const v=document.querySelector('.hero video');if(matchMedia('(prefers-reduced-motion: reduce)').matches||navigator.connection&&navigator.connection.saveData){v.remove()}
+</script>
+</body>
+</html>
